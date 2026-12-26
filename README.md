@@ -29,8 +29,8 @@ A terminal-based **Currency Converter** built using Node.js. It fetches live exc
 ## Project Structure
 
 ```text
-currency-converter/
-├── cli.js
+node-currency/
+├── currency.js
 └── package.json
 ```
 
